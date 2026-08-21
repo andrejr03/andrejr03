@@ -1,8 +1,8 @@
 # André Ramos
 
-**Artificial Intelligence Undergraduate Student | AI Systems Engineering, LLMOps, Backend & Platform Engineering**
+**Artificial Intelligence & Data Science Undergraduate @ UBI | AI Systems Engineering, LLMOps, Backend & Platform Engineering**
 
-I am preparing to begin university studies in Artificial Intelligence while building independent portfolio projects around reliable AI systems, local-first runtimes, backend services, and evaluation workflows.
+I am an Artificial Intelligence and Data Science undergraduate at the University of Beira Interior (UBI), building independent portfolio projects around reliable AI systems, local-first runtimes, backend services, and evaluation workflows.
 
 My work focuses on building reliable AI systems with deterministic execution, persistence, observability, operational tooling, and clear feedback loops for continuous improvement. I care about engineering discipline: systems should be understandable, testable, and useful beyond a notebook.
 
@@ -10,11 +10,25 @@ The projects below are self-directed portfolio work. They reflect my interest in
 
 ## Selected AI Projects
 
-### Prisma v2 — Production LLMOps Platform
+### Kalibra — Reproducible Visual-Inspection Runtime
+
+<a href="https://andrejr03.github.io/kalibra/"><img src="https://raw.githubusercontent.com/andrejr03/kalibra/main/assets/portfolio-experience/screenshots/runtime-inspection.png" alt="Kalibra governed runtime inspection with PCB input, PaDiM anomaly overlay, raw map, and recorded localization" width="520" /></a>
+
+A governed, reproducible visual-inspection runtime that verifies a PaDiM anomaly signal survives training, ONNX export, and ONNX Runtime. On the VisA proxy dataset, runtime equivalence across 6,492 samples recorded a maximum absolute deviation of `7.105e-15` against a `1e-12` tolerance—evidence of signal preservation through the integrated runtime, not accuracy, calibration, production readiness, or cross-domain validity.
+
+**Focus:** ML Systems Engineering · Reproducibility · Runtime Verification · ONNX Runtime · Deterministic Replay · Provenance Evidence
+
+**Status:** Completed Portfolio Project
+
+**Repository:** [github.com/andrejr03/kalibra](https://github.com/andrejr03/kalibra)
+
+**Live portfolio:** [andrejr03.github.io/kalibra](https://andrejr03.github.io/kalibra/)
+
+### Prisma v2 — Local-First LLMOps Runtime Core
 
 <img src="assets/01_ENGINEERING_OVERVIEW.png" alt="Prisma v2 engineering overview" width="620" />
 
-A local-first LLMOps platform focused on deterministic execution, persistence, evaluation, observability, prompt lifecycle, readiness, and operational tooling.
+A local-first LLMOps runtime core focused on deterministic execution, persistence, evaluation, observability, prompt lifecycle, readiness, and operational tooling.
 
 **Focus:** Local-First AI Runtime · LLMOps · Deterministic Execution · Persistence · Evaluation · Observability · Operational Tooling
 
@@ -97,22 +111,16 @@ A football match prediction tool that pairs predictive modelling with clear, hum
 
 ## Tools & Technologies
 
-- Python
-- Pandas
-- Scikit-learn
-- Streamlit
-- Plotly
-- Git
-- GitHub
-- Data Visualization
-- Model Evaluation
+- **Runtime & ML Systems:** Python · ONNX · ONNX Runtime · NumPy
+- **Backend & Persistence:** FastAPI · SQLAlchemy 2.0 · Alembic · Pydantic
+- **Quality & Delivery:** pytest · mypy · Ruff · Git · GitHub · GitHub Actions
 
 ## Current Focus
 
+- Studying Artificial Intelligence and Data Science at UBI
 - Building AI systems engineering and LLMOps portfolio projects
-- Strengthening backend engineering and platform engineering skills
-- Developing production-quality portfolio projects with clear evaluation and observability
-- Preparing for university studies in Artificial Intelligence
+- Strengthening backend and platform engineering skills
+- Deepening work on reproducibility, evaluation, runtime verification, and observability
 
 ## Contact
 
