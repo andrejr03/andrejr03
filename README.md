@@ -33,6 +33,8 @@ An ongoing experimental research project investigating how linear probes respond
 
 **2nd Place — Aveiro Tech City Hackathon 2026**
 
+<img src="assets/CTRLF_URBAN_ASSET_MAPPING_SHOWCASE.jpg" alt="CTRL+F interface showing urban assets on a map of Aveiro and a pedestrian crossing sign in the review panel" width="520" />
+
 **Team:** Overfit Happens (three students)
 
 CTRL+F uses street-level imagery to detect, classify and geolocate urban assets such as signs, waste containers, street lighting and benches. The pipeline merges detections across views into a GeoJSON inventory. A map interface allows technicians to review and validate the mapped assets.
