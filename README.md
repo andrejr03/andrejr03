@@ -1,18 +1,51 @@
 # André Ramos
 
-**Artificial Intelligence & Data Science Undergraduate @ UBI | AI Systems Engineering, LLMOps, Backend & Platform Engineering**
+**Artificial Intelligence & Data Science Undergraduate @ UBI | AI Research, LLM Interpretability, AI Evaluation & ML Systems Engineering**
 
-I am an Artificial Intelligence and Data Science undergraduate at the University of Beira Interior (UBI), building independent portfolio projects around reliable AI systems, local-first runtimes, backend services, and evaluation workflows.
+I study Artificial Intelligence and Data Science at the University of Beira Interior (UBI), Portugal. Through independent projects and collaborative technical challenges, I build and evaluate AI and machine learning systems with an emphasis on reproducible experiments and reliable software.
 
-My work focuses on building reliable AI systems with deterministic execution, persistence, observability, operational tooling, and clear feedback loops for continuous improvement. I care about engineering discipline: systems should be understandable, testable, and useful beyond a notebook.
+*Build it, then prove it.*
 
-The projects below are self-directed portfolio work. They reflect my interest in turning AI ideas into practical software that can be inspected, operated, and evaluated.
+## Academic Achievements
+
+- **University admission grade:** 19.2/20
+- **National Winner** — MILAGE Aprender+ 2026, Mathematics A
+- **11th Place** — Portuguese National AI Olympiad (ONIA), 2026
+
+## Research & Technical Interests
+
+- **Research:** LLM interpretability and representation analysis · Machine learning and deep learning · Experimental methodology and reproducibility · AI evaluation and reliability
+- **Engineering:** AI and ML systems engineering · LLMOps and runtime verification · Backend and platform engineering · Computer vision and recommendation systems
+
+## Ongoing Research
+
+### MissingLink — LLM Interpretability, Linear Probing and Structural Generalisation
+
+An ongoing experimental research project investigating how linear probes respond to matched linguistic interventions and structural changes in arithmetic determinacy tasks.
+
+**Focus:** LLM Interpretability · Representation Analysis · Linear Probing · Structural Generalisation · Experimental Methodology · Reproducibility
+
+**Status:** Ongoing Research Project — experimental validation pending. Engineering implementation and independent software acceptance are complete. Scientific experiments and results remain pending.
+
+## Collaborative Projects & Hackathons
+
+### CTRL+F — AI-Powered Urban Asset Mapping
+
+**2nd Place — Aveiro Tech City Hackathon 2026**
+
+**Team:** Overfit Happens (three students)
+
+CTRL+F uses street-level imagery to detect, classify and geolocate urban assets such as signs, waste containers, street lighting and benches. The pipeline merges detections across views into a GeoJSON inventory. A map interface allows technicians to review and validate the mapped assets.
+
+**Focus:** Computer Vision · Geospatial Data · Multi-view Deduplication · Human Validation
+
+**Repository:** [github.com/AndrePutoi/Overfit-Happens_CTRL-F](https://github.com/AndrePutoi/Overfit-Happens_CTRL-F)
 
 ## Selected AI Projects
 
 ### Kalibra — Reproducible Visual-Inspection Runtime
 
-<a href="https://andrejr03.github.io/kalibra/"><img src="https://raw.githubusercontent.com/andrejr03/kalibra/main/assets/portfolio-experience/screenshots/runtime-inspection.png" alt="Kalibra governed runtime inspection with PCB input, PaDiM anomaly overlay, raw map, and recorded localization" width="520" /></a>
+<a href="https://andrejr03.github.io/kalibra/"><img src="assets/kalibra-runtime-inspection.png" alt="Kalibra governed runtime inspection with PCB input, PaDiM anomaly overlay, raw map, and recorded localization" width="520" /></a>
 
 A governed, reproducible visual-inspection runtime that verifies a PaDiM anomaly signal survives training, ONNX export, and ONNX Runtime. On the VisA proxy dataset, runtime equivalence across 6,492 samples recorded a maximum absolute deviation of `7.105e-15` against a `1e-12` tolerance—evidence of signal preservation through the integrated runtime, not accuracy, calibration, production readiness, or cross-domain validity.
 
@@ -96,19 +129,6 @@ A football match prediction tool that pairs predictive modelling with clear, hum
 
 **Repository:** [github.com/andrejr03/statsport](https://github.com/andrejr03/statsport)
 
-## Technical Interests
-
-- LLMOps
-- AI Systems Engineering
-- Backend Engineering
-- Platform Engineering
-- AI Evaluation
-- Machine Learning
-- Recommendation Systems
-- Explainable AI
-- Predictive Analytics
-- Geospatial Analytics
-
 ## Tools & Technologies
 
 - **Runtime & ML Systems:** Python · ONNX · ONNX Runtime · NumPy
@@ -118,9 +138,8 @@ A football match prediction tool that pairs predictive modelling with clear, hum
 ## Current Focus
 
 - Studying Artificial Intelligence and Data Science at UBI
-- Building AI systems engineering and LLMOps portfolio projects
-- Strengthening backend and platform engineering skills
-- Deepening work on reproducibility, evaluation, runtime verification, and observability
+- Pursuing independent work on LLM interpretability and experimental methodology
+- Developing reliable AI and machine learning systems and documenting reproducible evaluations across my portfolio
 
 ## Contact
 
