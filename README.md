@@ -22,9 +22,10 @@ Can a linear probe become sensitive to an irrelevant wording cue while still tra
 
 I authored this exploratory, non-peer-reviewed study with substantial AI assistance. The probing results cover one small model in one synthetic domain and do not establish which information the model uses causally.
 
-## Academic Achievements
+## Academic Achievements & Awards
 
 - **University admission grade:** 19.2/20
+- **2nd Place** — CTRL+F, Aveiro Tech City Hackathon 2026 (team award)
 - **National Winner** — MILAGE Aprender+ 2026, Mathematics A
 - **11th Place** — Portuguese National AI Olympiad (ONIA), 2026
 
