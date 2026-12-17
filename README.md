@@ -6,7 +6,7 @@ I build and evaluate AI and machine learning systems through independent project
 
 *Build it, then prove it.*
 
-## Flagship Research Project
+## Featured Research
 
 ### MissingLink — Cue Sensitivity in Linear Probes
 
