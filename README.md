@@ -1,10 +1,26 @@
 # André Ramos
 
-**Artificial Intelligence & Data Science Undergraduate @ UBI | AI Research, LLM Interpretability, AI Evaluation & ML Systems Engineering**
+**Artificial Intelligence and Data Science undergraduate at Universidade da Beira Interior (UBI), Portugal**
 
-I study Artificial Intelligence and Data Science at the University of Beira Interior (UBI), Portugal. Through independent projects and collaborative technical challenges, I build and evaluate AI and machine learning systems with an emphasis on reproducible experiments and reliable software.
+I build and evaluate AI and machine learning systems through independent projects and collaborative technical challenges, with an emphasis on reproducible experiments and reliable software.
 
 *Build it, then prove it.*
+
+## Flagship Research Project
+
+### MissingLink — Cue Sensitivity in Linear Probes
+
+Can a linear probe become sensitive to an irrelevant wording cue while still tracking whether a set of facts determines an item's price?
+
+[Research repository](https://github.com/andrejr03/missinglink-research) · [Manuscript (PDF)](https://github.com/andrejr03/missinglink-research/blob/3ac99d332417ade7f0ba566aae5629c258dbfea5/docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.pdf) · [Research Explorer (local app)](https://github.com/andrejr03/missinglink-research/tree/3ac99d332417ade7f0ba566aae5629c258dbfea5/explorer) · [YouTube presentation](https://youtu.be/SD1DQu4Bn-Y)
+
+<a href="https://github.com/andrejr03/missinglink-research"><img src="assets/missinglink-explorer-overview.png" alt="MissingLink Research Explorer overview, showing how sensitivity to the wording cue rose while target discrimination stayed close to baseline at 75% agreement and fell near chance at 100%" width="760" /></a>
+
+**Method.** The study trained linear probes on Qwen2.5-1.5B-Instruct activations using synthetic price problems with exact labels. It varied how often a label-preserving wording edit agreed with the label in training, then measured cue sensitivity and target ranking separately.
+
+**Findings.** At 75% cue–label agreement, the edit strongly influenced rankings while target discrimination with wording held fixed stayed close to balanced training (0.679 vs. 0.698). At 100% agreement, it fell to 0.513 (chance is 0.5). A text-only control reproduced the cue effect, and transfer to two harder problem families was near chance. In a separate study, both model evaluators classified all 256 sampled prompts correctly under their respective presentation conditions. Exact checks found one invalid proof and one citation of an unstated fact.
+
+I authored this exploratory, non-peer-reviewed study with substantial AI assistance. The probing results cover one small model in one synthetic domain and do not establish which information the model uses causally.
 
 ## Academic Achievements
 
@@ -16,16 +32,6 @@ I study Artificial Intelligence and Data Science at the University of Beira Inte
 
 - **Research:** LLM interpretability and representation analysis · Machine learning and deep learning · Experimental methodology and reproducibility · AI evaluation and reliability
 - **Engineering:** AI and ML systems engineering · LLMOps and runtime verification · Backend and platform engineering · Computer vision and recommendation systems
-
-## Ongoing Research
-
-### MissingLink — LLM Interpretability, Linear Probing and Structural Generalisation
-
-An ongoing experimental research project investigating how linear probes respond to matched linguistic interventions and structural changes in arithmetic determinacy tasks.
-
-**Focus:** LLM Interpretability · Representation Analysis · Linear Probing · Structural Generalisation · Experimental Methodology · Reproducibility
-
-**Status:** Ongoing Research Project — experimental validation pending. Engineering implementation and independent software acceptance are complete. Scientific experiments and results remain pending.
 
 ## Collaborative Projects & Hackathons
 
@@ -146,3 +152,4 @@ A football match prediction tool that pairs predictive modelling with clear, hum
 ## Contact
 
 - **LinkedIn:** https://www.linkedin.com/in/andr%C3%A9-ramos-8307b5416/
+- **YouTube:** [André Ramos](https://www.youtube.com/@andreramos_03)
